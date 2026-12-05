@@ -1,3 +1,7 @@
+## v1.0.2 Beta – Public beta release preparation
+- Added public repository documentation, MIT license references, installer build instructions and GitHub Actions release automation.
+- Added VYRON brand artwork to the README; actual application screenshots are intentionally reserved for verified captures from a running build.
+
 ## v1.0.2 Beta – UI polish
 - Increased VYRON wordmark glitch intensity and frequency while preserving a readable white core.
 - Removed inherited dark label backgrounds with an explicit transparent QLabel style.
@@ -36,7 +40,7 @@
 - Dashboard effect status now follows applied hardware state (including Off/Disconnected), not merely the selected combo-box item.
 - Active RGB effects are queued and resumed after physical-controller reconnection.
 - Fixed packaged resource icon lookup and removed a redundant settings-manager instance at app startup.
-- Mapping Studio's current limitation is now explicit: it stores a preset selection but does not yet perform live remapping.
+- This earlier audit note was superseded by the completed Mapping Studio implementation documented above: live remapping is now applied through the virtual-controller input router.
 
 ## Profile auto-load fix
 - Fixed the PySide6 QListWidget.findItems call in profile refresh: use Qt.MatchFlag.MatchExactly instead of integer 0.
