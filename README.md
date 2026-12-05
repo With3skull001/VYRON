@@ -28,15 +28,20 @@ VYRON is a Windows controller utility for supported HID gamepads. It combines li
 | **Virtual Controller** | Routes physical input to a virtual Xbox 360 controller through ViGEmBus |
 | **System tray** | Supports tray behavior, startup options and profile auto-load |
 
+
 ## Screenshots
 
-The banner above is VYRON's brand artwork, not an application screenshot. Real application screenshots will be added here after the first public build is captured, so the repository does not misrepresent concept art as running software.
-
-<!-- Add verified application captures here, for example:
+### Dashboard
 ![VYRON Dashboard](docs/images/dashboard.png)
+
+### Input Tester
 ![VYRON Input Tester](docs/images/input-tester.png)
+
+### Mapping Studio
 ![VYRON Mapping Studio](docs/images/mapping-studio.png)
--->
+
+### RGB Studio
+![VYRON RGB Studio](docs/images/rgb-studio.png)
 
 ## Download and installation
 
